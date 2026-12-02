@@ -4829,8 +4829,6 @@ async function deleteImage(path) {
 // ----------------------------------------------
 // --------------------------------------------------
 // lllllllllllllllllllll
-// kkkkkkkkkkkkkkkkkkkkkkkkkk
-// kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk
 
 
 
