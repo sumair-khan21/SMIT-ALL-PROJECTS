@@ -4827,8 +4827,4 @@ async function deleteImage(path) {
 // registration form and admin with supabse
 // post app
 // ----------------------------------------------
-// llll
-// kkkkkkkkkkkkkkkkkkkkkkkkkkkkkk
-// /,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-// llllllllllllllllllllllllllllllllllllllllllllllllllllll
-// jsdfhsjdfs bnsd oiasnda sd
+//
